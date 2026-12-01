@@ -1,0 +1,8 @@
+# AoC asks you not to publish your inputs
+inputs/
+.aoc-session
+build/
+.gradle/
+.idea/
+*.iml
+out/
